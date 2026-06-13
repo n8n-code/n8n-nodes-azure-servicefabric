@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-azure-servicefabric",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Service Fabric REST Client APIs manage clusters, applications, and services.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-azure-servicefabric",
